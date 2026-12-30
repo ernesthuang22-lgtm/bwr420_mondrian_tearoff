@@ -26,7 +26,7 @@
 | :---: | :---: |
 | ![Mondrian Edge](dist/m1_ssd1683_edge.png) | ![Tear-Off Mode 2 6w](dist/m2_ssd1683_may6w.png) |
 
-硬件与协议分析见：[docs/BWR420_V1103_硬件与固件结构说明.md](./docs/BWR420_V1103_硬件与固件结构说明.md)。
+硬件与协议分析见：[docs/BWR420_V1103_HARDWARE_AND_FIRMWARE.md](./docs/BWR420_V1103_HARDWARE_AND_FIRMWARE.md)。
 
 > 说明：本仓库仅备份补丁脚本、字库生成代码、ARMv6-M 仿真测试、差异报告、仿真图与技术文档，**不包含**任何厂商原始或衍生 `.img` 固件二进制文件。
 
