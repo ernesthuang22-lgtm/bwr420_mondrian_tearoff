@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.pyo
+*.img
+*.bin
+*.apk
+*.docx
+*.jpg
+*.jpeg
+.DS_Store
+Thumbs.db
